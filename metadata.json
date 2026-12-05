@@ -1,0 +1,6 @@
+{
+  "name": "Aesthetic Keys",
+  "description": "Your Style. Your Keys. Your Vibe. A premium customizable Android keyboard theme marketplace, Theme Studio, and Sound Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

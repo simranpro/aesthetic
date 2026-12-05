@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Aesthetic Keys</string>
+    <string name="tagline">Your Style. Your Keys. Your Vibe.</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_sounds">Sounds</string>
+    <string name="nav_library">My Themes</string>
+    <string name="search_themes_placeholder">Search themes, vibes, creators…</string>
+    <string name="create_your_own_title">Create Your Own Theme</string>
+    <string name="create_your_own_subtitle">Design keys, upload photos, pick fonts &amp; craft your signature vibe.</string>
+    <string name="section_active_keyboard">Active Keyboard</string>
+    <string name="section_featured">Featured Drops</string>
+    <string name="section_trending">Trending Now</string>
+    <string name="section_recent">Recently Added</string>
+    <string name="section_favorites">Your Favorites</string>
+    <string name="section_community">Community Picks</string>
+    <string name="action_customize">Customize</string>
+    <string name="action_apply">Apply</string>
+    <string name="action_applied">Active</string>
+    <string name="action_save_theme">Save Theme</string>
+    <string name="action_duplicate">Duplicate</string>
+    <string name="action_export">Export JSON</string>
+    <string name="action_import">Import JSON</string>
+    <string name="action_new_theme">New from Scratch</string>
+    <string name="sound_studio_title">Sound Studio</string>
+    <string name="sound_studio_subtitle">Sculpt acoustic keypresses and tactile haptics.</string>
+    <string name="theme_studio_title">Theme Studio</string>
+</resources>

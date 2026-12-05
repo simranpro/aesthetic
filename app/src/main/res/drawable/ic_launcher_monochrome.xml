@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bold sculpted keycap silhouette centered in 66dp safe zone for Material You themed icons -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,34 C34,29.5 37.5,26 42,26 L66,26 C70.5,26 74,29.5 74,34 L77,64 C77.5,69.5 73.2,74 67.6,74 L40.4,74 C34.8,74 30.5,69.5 31,64 Z M42,32 C39.8,32 38,33.8 38,36 L38,56 C38,58.2 39.8,60 42,60 L66,60 C68.2,60 70,58.2 70,56 L70,36 C70,33.8 68.2,32 66,32 Z" />
+    <!-- Four-point sparkle star accent inside keycap top-right -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M59,36 L60.8,41.2 L66,43 L60.8,44.8 L59,50 L57.2,44.8 L52,43 L57.2,41.2 Z" />
+</vector>
